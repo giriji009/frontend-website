@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blog - Zentella</title>
+    <link rel="stylesheet" href="/css/style.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <style>
+        .page-header {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            padding: 8rem 0 4rem;
+            margin-top: 80px;
+            text-align: center;
+            color: white;
+        }
+
+        .page-header h1 {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+        }
+
+        .blog-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 2rem;
+            padding: 4rem 0;
+        }
+
+        .blog-card {
+            background: white;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s ease;
+        }
+
+        .blog-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .blog-image {
+            height: 200px;
+            background: linear-gradient(135deg, #6366f1 0%, #8b5cf6 100%);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 3rem;
+        }
+
+        .blog-content {
+            padding: 2rem;
+        }
+
+        .blog-date {
+            color: #6366f1;
+            font-size: 0.9rem;
+            font-weight: 500;
+            margin-bottom: 0.5rem;
+        }
+
+        .blog-title {
+            font-size: 1.3rem;
+            color: #333;
+            margin-bottom: 1rem;
+            font-weight: 600;
+        }
+
+        .blog-excerpt {
+            color: #666;
+            line-height: 1.6;
+            margin-bottom: 1.5rem;
+        }
+
+        .blog-read-more {
+            color: #6366f1;
+            text-decoration: none;
+            font-weight: 500;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            transition: color 0.3s ease;
+        }
+
+        .blog-read-more:hover {
+            color: #5855eb;
+        }
+
+        @media (max-width: 768px) {
+            .page-header h1 {
+                font-size: 2.5rem;
+            }
+            
+            .blog-grid {
+                grid-template-columns: 1fr;
+                padding: 2rem 0;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <h2>ZENTELLA</h2>
+            </div>
+            <nav class="navbar">
+                <ul class="nav-menu">
+                    <li><a href="/" class="nav-link">HOME</a></li>
+                    <li><a href="/about" class="nav-link">ABOUT US</a></li>
+                    <li><a href="/services" class="nav-link">SERVICES</a></li>
+                   <li class="dropdown">
+                        <a href="#" class="nav-link">EXPLORE ZENTELLA <i class="fas fa-chevron-down"></i></a>
+                        <div class="dropdown-content">
+                            <a href="/about#team">Our Team</a>
+                            
+                        </div>
+                    </li>
+                    <li><a href="/blog" class="nav-link active">BLOG</a></li>
+                    <li><a href="/contact" class="nav-link">CONTACT US</a></li>
+                </ul>
+                <div class="auth-buttons">
+                    <button class="login-btn" onclick="window.location.href='/login'">LOGIN</button>
+                    <button class="signup-btn" onclick="window.location.href='/signup'">SIGNUP</button>
+                </div>
+                <div class="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1>Our Blog</h1>
+            <p>Latest insights and updates from Zentella</p>
+        </div>
+    </section>
+
+    <!-- Blog Posts -->
+    <section class="container">
+        <div class="blog-grid">
+            <div class="blog-card">
+                <div class="blog-image">
+                    <i class="fas fa-code"></i>
+                </div>
+                <div class="blog-content">
+                    <div class="blog-date">January 15, 2025</div>
+                    <h3 class="blog-title">The Future of Web Development</h3>
+                    <p class="blog-excerpt">Exploring the latest trends and technologies shaping the future of web development in 2025.</p>
+                    <a href="#" class="blog-read-more">
+                        Read More <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+            </div>
+
+            <div class="blog-card">
+                <div class="blog-image">
+                    <i class="fas fa-mobile-alt"></i>
+                </div>
+                <div class="blog-content">
+                    <div class="blog-date">January 10, 2025</div>
+                    <h3 class="blog-title">Mobile App Development Best Practices</h3>
+                    <p class="blog-excerpt">Essential guidelines for creating successful mobile applications that users love.</p>
+                    <a href="#" class="blog-read-more">
+                        Read More <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+            </div>
+
+            <div class="blog-card">
+                <div class="blog-image">
+                    <i class="fas fa-chart-line"></i>
+                </div>
+                <div class="blog-content">
+                    <div class="blog-date">January 5, 2025</div>
+                    <h3 class="blog-title">Digital Marketing Strategies for 2025</h3>
+                    <p class="blog-excerpt">Effective digital marketing techniques to grow your business in the new year.</p>
+                    <a href="#" class="blog-read-more">
+                        Read More <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+            </div>
+
+            <div class="blog-card">
+                <div class="blog-image">
+                    <i class="fas fa-cloud"></i>
+                </div>
+                <div class="blog-content">
+                    <div class="blog-date">December 28, 2024</div>
+                    <h3 class="blog-title">Cloud Migration Guide</h3>
+                    <p class="blog-excerpt">Step-by-step guide to successfully migrate your business to the cloud.</p>
+                    <a href="#" class="blog-read-more">
+                        Read More <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+            </div>
+
+            <div class="blog-card">
+                <div class="blog-image">
+                    <i class="fas fa-shield-alt"></i>
+                </div>
+                <div class="blog-content">
+                    <div class="blog-date">December 20, 2024</div>
+                    <h3 class="blog-title">Cybersecurity Essentials</h3>
+                    <p class="blog-excerpt">Protect your business from cyber threats with these essential security measures.</p>
+                    <a href="#" class="blog-read-more">
+                        Read More <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+            </div>
+
+            <div class="blog-card">
+                <div class="blog-image">
+                    <i class="fas fa-lightbulb"></i>
+                </div>
+                <div class="blog-content">
+                    <div class="blog-date">December 15, 2024</div>
+                    <h3 class="blog-title">Innovation in Tech Industry</h3>
+                    <p class="blog-excerpt">How innovation is driving the technology industry forward and creating new opportunities.</p>
+                    <a href="#" class="blog-read-more">
+                        Read More <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>ZENTELLA</h3>
+                    <p>Empowering businesses with innovative digital solutions.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Services</h4>
+                    <ul>
+                        <li><a href="/services">Web Development</a></li>
+                        <li><a href="/services">Mobile Apps</a></li>
+                        <li><a href="/services">Digital Marketing</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Company</h4>
+                    <ul>
+                        <li><a href="/about">About Us</a></li>
+                        <li><a href="/blog">Blog</a></li>
+                        <li><a href="/contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Connect</h4>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Zentella. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- WhatsApp Widget -->
+    <div class="whatsapp-widget">
+        <a href="https://wa.me/1234567890" target="_blank">
+            <i class="fab fa-whatsapp"></i>
+        </a>
+    </div>
+
+    <!-- User Info Display -->
+    <div id="user-info" class="user-info hidden">
+        <span id="user-name">Welcome, User!</span>
+        <button id="logout-btn" class="logout-btn">Logout</button>
+    </div>
+
+    <script src="/js/auth.js"></script>
+    <script src="/js/main.js"></script>
+</body>
+</html>
